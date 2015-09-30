@@ -1,4 +1,4 @@
-Bu paket, uri parametrelerinden eloquent query oluşturur.
+Bu paket, uri parametrelerinden Eloquent sorgusu oluşturur.
 
 ## Örnek
 
