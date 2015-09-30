@@ -5,3 +5,5 @@
 [3. Sabit Parametreler](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Sabit-Parametreler)
 
 [4. Kurulum](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Kurulum)
+
+[5. Kullanım](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Kullan%C4%B1m)
