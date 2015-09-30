@@ -7,3 +7,9 @@
 [4. Kurulum](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Kurulum)
 
 [5. Kullanım](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Kullan%C4%B1m)
+
+[6. Methodlar](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Methodlar/_edit)
+
+[7. Özel Filtre Oluşturma](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/%C3%96zel-Filtre-Olu%C5%9Fturma)
+
+[8. Özel Filtreden Operatöre (=, !=, <, <=, >, >=) Erişme](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/%C3%96zel-Filtrede-Operat%C3%B6re-Eri%C5%9Fme)
