@@ -1,0 +1,8 @@
+- /api/users?age<18
+- /api/users?age<=18
+- /api/users?age>18
+- /api/users?age>=18
+- /api/users?age!=18
+- /api/users?age=18
+- /api/users?columns=name,age,city_id
+- /api/users?includes=city,country,town 
