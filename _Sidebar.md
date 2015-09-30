@@ -1,1 +1,1 @@
-afe
+[1. Nedir](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Giri%C5%9F)
