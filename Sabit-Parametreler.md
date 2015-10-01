@@ -6,7 +6,17 @@ Sıralama için kullanılır, iki parametre alır.
 
 **Default** id,desc
 
-**Örnek** ?order=id,desc
+**Örnek** `?order=id,desc`
+
+### group_by
+
+Gruplama için kullanılır.
+
+**Parametreler** (String groups)
+
+**Default** -
+
+**Örnek** `?group_by=id,name,....`
 
 ### limit
 
@@ -18,7 +28,7 @@ Kaç adet satır döndürüleceğini tanımlar
 
 **Örnek** ?limit=5
 
-### Page
+### page
 
 Sayfalandırma parametresi
 
@@ -28,7 +38,7 @@ Sayfalandırma parametresi
 
 **Örnek** ?page=3
 
-### Columns
+### columns
 
 Sorguda getirilmesini istenen tablo sütunları
 
@@ -38,7 +48,7 @@ Sorguda getirilmesini istenen tablo sütunları
 
 **Örnek** ?columns=name,age,city_id,town_id,email
 
-### Includes
+### includes
 
 Eager Loading. 
 
