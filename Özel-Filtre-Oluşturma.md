@@ -11,7 +11,7 @@ Unutmayın, bu paket url üzerinden gönderilen parametrelerde (sabit parametrel
 
 Tablo sütunlarınızın isimlerinin api parametrelerinde açıkca kullanılmasının güvenlik zaafı oluşturacağını düşünüyorsanız özel filtreler ile bu durumu engelleyebilirsiniz.
 
-Özel filtre ile ?name=Selahattin şeklinde gelen sorguyu `name` sütunu yerine gerçek tablonuzdaki gerçek sütun ismi ile sorgulatabilirsiniz.
+Özel filtre ile ?name=Selahattin şeklinde gelen sorguyu `name` sütunu yerine tablonuzdaki gerçek sütun ismi ile sorgulatabilirsiniz.
 
 
 1. İlk olarak kullanıcağınız model için bir `QueryBuilder` sınıfından türeyen bir sınıf oluşturun.
