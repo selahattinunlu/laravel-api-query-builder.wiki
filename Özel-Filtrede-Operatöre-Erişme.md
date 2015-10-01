@@ -1,5 +1,7 @@
 Eğer özel filtreniz içerisinde sadece "=" operatorunu kullanmayacaksanız ve url parametresinde hangi operatorun
-kullandığına erişmek isterseniz methodunuzu şu şekilde güncelleyin
+kullandığına erişmek isterseniz methodunuza son parametre olarak  "$operator" parametresini dahil etmeniz yeterli.
+
+Yani methodunuzu şu şekilde güncellemelisiniz:
 
 ``` php
 <?php 
