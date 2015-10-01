@@ -25,7 +25,7 @@ Tablo sütunlarınızın isimlerinin api parametrelerinde açıkca kullanılmas�
 	{
 		public function filterByName($query, $name)
 		{
-	           return $query->where('fullname', $name)
+	           return $query->where('fullname', $name);
 		}
 	}
 ?>
@@ -66,7 +66,7 @@ Son olarak controller içerisinde QueryBuilder sınıfı yerine oluşturduğunuz
 
 Basit where sorgularını yerine çok daha karmaşık sorgulara ihtiyaç duyduğunuz zaman da özel filtre oluşturarak bu ihtiyacınızı giderebilirsiniz.
 
-Bu paket herhangi bir özel filtre olmadığında `api/users?city_name=Istanbul` adresine gelen sorguyu `users` tablosundaki `city_name` sütununa göre filtrelemye çalışır.
+Bu paket herhangi bir özel filtre olmadığında `api/users?city_name=Istanbul` adresine gelen sorguyu `users` tablosundaki `city_name` sütununa göre filtrelemeye çalışır.
 
 Fakat sizin `users` tablonuzda şehirler ile ilgili ilişkilendirmeyi `city_id` sütunu ile yaptığınızı varsayalım. Bu durumda karmaşık bir where sorgusu oluşturmak için özel filtre oluşturmalısınız.
 
