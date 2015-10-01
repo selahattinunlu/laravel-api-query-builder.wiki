@@ -72,3 +72,8 @@
 - **Oluşacak sorgu =** `Users::where('age', '>=', 18)`
 
 ---
+
+**whereBetween tipinde sorgular için** bir parametreyi birden fazla filtreleyebilirsiniz
+
+- `/api/users?age>10&age<20`
+- **Oluşacak sorgu** `Users::where('age', '>', 10)->where('age', '<', 20)`
