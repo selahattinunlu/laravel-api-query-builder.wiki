@@ -1,5 +1,5 @@
 Eğer özel filtreniz içerisinde sadece "=" operatorunu kullanmayacaksanız ve url parametresinde hangi operatorun
-kullandığına erişmek isterseniz methodunuza son parametre olarak  "$operator" parametresini dahil etmeniz yeterli.
+kullandığına erişmek isterseniz methodunuza bir parametre daha eklemeniz yeterli.
 
 Yani methodunuzu şu şekilde güncellemelisiniz:
 
