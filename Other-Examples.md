@@ -5,7 +5,7 @@
 - `/api/users?columns=name,age,city_id`
 - **The resulting query =** `Users::select(['name', 'age', 'city_id'])`
 
-**İlişkisel tablolarda sütun seçimi**
+**For relations**
 
 - `/api/users?columns=*,city.id,city.name&includes=city`
 - **The resulting query** =
@@ -37,7 +37,7 @@ User::with(['city' => function($q) {
 - `/api/users?order_by=name,asc`
 - **The resulting query =** `Users::orderBy('name', 'asc')`
 
-Birden fazla order_by parametresi de ekleyebilirsiniz
+You can sort by multiple columns:
 
 - `/api/users?order_by=name,asc|age,desc|...`
 - **The resulting query =** `Users::orderBy('name', 'asc')->orderBy('age', 'desc')`
@@ -51,7 +51,7 @@ Birden fazla order_by parametresi de ekleyebilirsiniz
 
 ---
 
-## Tablo Sütunları (Where Sorguları)
+## Where queries
 
 - `/api/users?name=Selahattin`
 - **The resulting query =** `Users::where('name', '=', 'Selahattin')`
@@ -88,7 +88,6 @@ Birden fazla order_by parametresi de ekleyebilirsiniz
 
 ---
 
-
 - `/api/users?age<=18`
 - **The resulting query =** `Users::where('age', '<=', 18)`
 
@@ -99,7 +98,7 @@ Birden fazla order_by parametresi de ekleyebilirsiniz
 
 ---
 
-**whereBetween tipinde sorgular için** bir parametreyi birden fazla filtreleyebilirsiniz
+**For whereBetween:**
 
 - `/api/users?age>10&age<20`
 - **The resulting query** `Users::where('age', '>', 10)->where('age', '<', 20)`
