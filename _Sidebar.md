@@ -12,7 +12,7 @@
 
 [6. Methods](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Methods)
 
-[7. Custom Filter](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Custom-Filter)
+[7. Creating Custom Filter](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Creating-Custom-Filter)
 
 [8. Access Operator](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Access-Operator)
 
