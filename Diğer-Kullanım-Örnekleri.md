@@ -1,22 +1,35 @@
 ## Sabit Parametreler
 
+#### columns
+
 - `/api/users?columns=name,age,city_id`
 - **Oluşacak sorgu =** `Users::select(['name', 'age', 'city_id'])`
 
 ---
+
+#### includes
 
 - `/api/users?includes=city,country,town`
 - **Oluşacak sorgu =** `Users::with(['city', 'country', 'town'])`
 
 ---
 
+#### limit
+
 - `/api/users?limit=3`
 - **Oluşacak sorgu =** `Users::take(3)`
 
 ---
 
-- `/api/users?order=name,asc`
+#### order_by
+
+- `/api/users?order_by=name,asc`
 - **Oluşacak sorgu =** `Users::orderBy('name', 'asc')`
+
+Birden fazla order_by parametresi de ekleyebilirsiniz
+
+- `/api/users?order_by=name,asc|age,desc|...`
+- **Oluşacak sorgu =** `Users::orderBy('name', 'asc')->orderBy('age', 'desc')`
 
 ---
 
