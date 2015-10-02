@@ -2,7 +2,7 @@ Bu paket, uri parametrelerinden Eloquent sorgusu oluşturur.
 
 ## Örnek
 
-`/api/users?name=se*&age!=18&order=age,asc&limit=2&columns=name,age,city_id&includes=city`
+`/api/users?name=se*&age!=18&order_by=age,asc&limit=2&columns=name,age,city_id&includes=city`
 
 adresine yapılan sorguyu
 
