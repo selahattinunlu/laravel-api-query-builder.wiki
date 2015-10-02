@@ -7,7 +7,7 @@
 
 **İlişkisel tablolarda sütun seçimi**
 
-- `/api/users?columns=*,city.id,city.name`&includes=city
+- `/api/users?columns=*,city.id,city.name&includes=city`
 - **Oluşacak Sorgu** =
 
 ``` php
