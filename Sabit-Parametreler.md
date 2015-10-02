@@ -1,4 +1,4 @@
-### order
+### order_by
 
 Sıralama için kullanılır, iki parametre alır. 
 
@@ -6,7 +6,7 @@ Sıralama için kullanılır, iki parametre alır.
 
 **Default** id,desc
 
-**Örnek** `?order=id,desc`
+**Örnek** `?order_by=id,desc`
 
 ### group_by
 
