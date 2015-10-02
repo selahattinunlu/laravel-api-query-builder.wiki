@@ -10,11 +10,11 @@
 
 [5. Usage](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Usage)
 
-[6. Methods]()
+[6. Methods](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Methods)
 
-[7. Custom Filter]()
+[7. Custom Filter](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Custom-Filter)
 
-[8. Access Operator]()
+[8. Access Operator](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Access-Operator)
 
 ### Türkçe
 
