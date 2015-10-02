@@ -14,12 +14,12 @@ composer update
 
 ### Service Provider
 
-config/app.php içerisinde yer alan providers dizisine şu satırı ekleyin
+Add this line into config/app.php file's providers
 
 `'Unlu\Laravel\Api\ApiQueryBuilderServiceProvider',`
 
-### Konfigürasyon Dosyası
+### Configuration File
 
-Ön tanımlı limit ve orderBy parametrelerini değiştirmek isterseniz komut satırında şu satırı çalıştırın:
+If you want to change default limit and orderBy parameters, run this command on the terminal:
 
 `php artisan vendor:publish --provider="Unlu\Laravel\Api\ApiQueryBuilderServiceProvider"`
