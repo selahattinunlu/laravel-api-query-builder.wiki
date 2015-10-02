@@ -33,6 +33,8 @@ Birden fazla order_by parametresi de ekleyebilirsiniz
 
 ---
 
+#### page
+
 - `/api/users?page=2`
 - **Oluşacak sorgu =** `Users::skip(2 - 1 * {limit})`
 
