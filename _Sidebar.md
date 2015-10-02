@@ -6,9 +6,9 @@
 
 [3. Constant Parameters](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Constant-Parameters)
 
-[4. Installation]()
+[4. Installation](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Installation)
 
-[5. Usage]()
+[5. Usage](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Usage)
 
 [6. Methods]()
 
