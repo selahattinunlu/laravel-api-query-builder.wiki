@@ -5,6 +5,17 @@
 - `/api/users?columns=name,age,city_id`
 - **Oluşacak sorgu =** `Users::select(['name', 'age', 'city_id'])`
 
+**İlişkisel tablolarda sütun seçimi**
+
+- `/api/users?columns=*,city.id,city.name`
+- **Oluşacak Sorgu** =
+
+``` php
+User::with(['city' => function($q) {
+     return $q->select(['id', 'name']);
+}])->select(['*'])
+```
+
 ---
 
 #### includes
