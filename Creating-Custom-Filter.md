@@ -8,13 +8,9 @@ Remember, this package firstly checks whether it is or not custom filter. (excep
 
 ### 1. If you don't want to use table column names clearly with the API parameters:
 
-Tablo sütunlarınızın isimlerinin api parametrelerinde açıkca kullanılmasının güvenlik zaafı oluşturacağını düşünüyorsanız özel filtreler ile bu durumu engelleyebilirsiniz.
+- Create a class derived from QueryBuilder
 
-Özel filtre ile ?name=Selahattin şeklinde gelen sorguyu `name` sütunu yerine tablonuzdaki gerçek sütun ismi ile sorgulatabilirsiniz.
-
-
-1. İlk olarak kullanıcağınız model için bir `QueryBuilder` sınıfından türeyen bir sınıf oluşturun.
-2. Daha sonra özel filtreleme uygulanacak olan url ile gelen parametre ismini studly case olacak şekilde ("filterByParameterName") methodunuzu oluşturun.
+- Then, add method into this class. Method name must be study case type and begin with "filterBy". (eg: "filterByName" for "?name" query parameter)
 
 ``` php
 <?php 
@@ -24,13 +20,13 @@ Tablo sütunlarınızın isimlerinin api parametrelerinde açıkca kullanılmas�
 	{
 		public function filterByName($query, $name)
 		{
-	           return $query->where('fullname', $name);
+	           return $query->where('firstname', $name);
 		}
 	}
 ?>
 ```
 
-Son olarak controller içerisinde QueryBuilder sınıfı yerine oluşturduğunuz sınıfı kullanın.
+- Finally, use this class instead of the QueryBuilder class in your controller file.
 
 ``` php
 <?php 
@@ -63,11 +59,9 @@ Son olarak controller içerisinde QueryBuilder sınıfı yerine oluşturduğunuz
 
 ### 2. When you need the advanced query:
 
-Basit where sorgularını yerine çok daha karmaşık sorgulara ihtiyaç duyduğunuz zaman da özel filtre oluşturarak bu ihtiyacınızı giderebilirsiniz.
+You can also use this when you needed the advanced query instead of basic where query.
 
-Bu paket herhangi bir özel filtre olmadığında `api/users?city_name=Istanbul` adresine gelen sorguyu kullandığınız modelin tablosundaki `city_name` sütununa göre filtrelemeye çalışır.
-
-Fakat sizin `users` tablonuzda şehirler ile ilgili ilişkilendirmeyi `city_id` sütunu ile yaptığınızı varsayalım. Bu durumda karmaşık bir where sorgusu oluşturmak için özel filtre oluşturmalısınız.
+Example for `/api/users?city_name=Istanbul`
 
 ``` php
 
