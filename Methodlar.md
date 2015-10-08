@@ -1,9 +1,23 @@
 ### ->paginate()
 
+Uri parametrelerinden query oluşturur.
+
 ``` php
 $queryBuilder = new QueryBuilder(new User, $request);
 
-$queryBuilder->paginate()
+$queryBuilder->build()
+```
+
+---
+
+### Sorgu sonucuna ulaşmak için kullanılabilecek metotlar
+
+### ->paginate()
+
+``` php
+$queryBuilder = new QueryBuilder(new User, $request);
+
+$queryBuilder->build()->paginate()
 ```
 
 Eğer url parametresinde "?limit" yoksa ön tanımlı olan 15'i limit değeri kabul eder ve 15'erli sayfalandırma yapar.
@@ -14,20 +28,20 @@ Eğer url parametresinde "?limit" yoksa ön tanımlı olan 15'i limit değeri ka
 ``` php
 $queryBuilder = new QueryBuilder(new User, $request);
 
-$queryBuilder->get()
+$queryBuilder->build()->get()
 ```
 
 paginate() methodunda olduğu gibi "limit" parametresi yoksa ön tanımlı olarak 15'i limit kabul ederek 15 sonuç döndürür.
 "?limit=2" şeklinde bir parametre varsa 2 adet sonuç döner.
 
-### ->result()
+---
+
+### ->lists(String $value, String $key)
 
 ``` php
 $queryBuilder = new QueryBuilder(new User, $request);
 
-$queryBuilder->paginate()->result();
-// or
-$queryBuilder->get()->result();
+$queryBuilder->build()->lists('name', 'id');
 ```
 
-`paginate()` ve `get()` methodlarından sonra oluşturulan sorgunun sonucuna ulaşmak için kullanır.
+---
