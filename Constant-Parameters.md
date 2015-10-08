@@ -16,11 +16,11 @@
 
 ### limit
 
-**Parameters** (Integer limit)
+**Parameters** (Integer limit or String 'unlimited')
 
 **Default** 15
 
-**Example** ?limit=5
+**Example** ?limit=5, ?limit=unlimited
 
 ### page
 
