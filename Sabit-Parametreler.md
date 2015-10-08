@@ -22,11 +22,11 @@ Gruplama için kullanılır.
 
 Kaç adet satır döndürüleceğini tanımlar
 
-**Parametreler** (Integer limit)
+**Parametreler** (Integer limit ya da String 'unlimited')
 
 **Default** 15
 
-**Örnek** ?limit=5
+**Örnek** ?limit=5, ?limit=unlimited
 
 ### page
 
