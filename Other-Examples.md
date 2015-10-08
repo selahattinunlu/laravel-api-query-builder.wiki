@@ -30,6 +30,10 @@ User::with(['city' => function($q) {
 - `/api/users?limit=3`
 - **The resulting query =** `Users::take(3)`
 
+**For unlimited**
+
+- `/api/users?limit=unlimited`
+
 ---
 
 #### order_by
