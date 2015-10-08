@@ -16,7 +16,7 @@ class UsersController extends Controller
     $queryBuilder = new QueryBuilder(new User, $request);
     
     return response->json([
-      'data' => $queryBuilder->paginate()->result(),
+      'data' => $queryBuilder->build()->paginate(),
       .
       .
     ]);
