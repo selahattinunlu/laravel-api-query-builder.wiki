@@ -33,6 +33,7 @@ User::with(['city' => function($q) {
 **Limitsiz bir şekilde veriyi almak için**
 
 - `/api/users?limit=unlimited`
+
 ---
 
 #### order_by
