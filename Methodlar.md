@@ -1,4 +1,4 @@
-### ->paginate()
+### ->build()
 
 Uri parametrelerinden query oluşturur.
 
