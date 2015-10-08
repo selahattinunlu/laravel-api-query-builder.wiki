@@ -1,9 +1,19 @@
+### ->build()
+
+It builds query with uri parameters.
+
+``` php
+$queryBuilder = new QueryBuilder(new User, $request);
+
+$queryBuilder->build();
+```
+
 ### ->paginate()
 
 ``` php
 $queryBuilder = new QueryBuilder(new User, $request);
 
-$queryBuilder->paginate()
+$queryBuilder->build()->paginate();
 ```
 
 ### ->get()
@@ -11,17 +21,27 @@ $queryBuilder->paginate()
 ``` php
 $queryBuilder = new QueryBuilder(new User, $request);
 
-$queryBuilder->get()
-```
+$queryBuilder->build()->get();
 
-### ->result()
+---
 
-To access the query results:
+### ->lists(String $value, String $key)
 
 ``` php
 $queryBuilder = new QueryBuilder(new User, $request);
 
-$queryBuilder->paginate()->result();
+$queryBuilder->build()->lists('name', 'id');
+
+---
+
+### To access the query results:
+
+``` php
+$queryBuilder = new QueryBuilder(new User, $request);
+
+$queryBuilder->build()->paginate();
 // or
-$queryBuilder->get()->result();
+$queryBuilder->build()->get();
+// or
+$queryBuilder->build()->lists('name', 'id');
 ```
