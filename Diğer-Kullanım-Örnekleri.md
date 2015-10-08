@@ -30,6 +30,9 @@ User::with(['city' => function($q) {
 - `/api/users?limit=3`
 - **Oluşacak sorgu =** `Users::take(3)`
 
+**Limitsiz bir şekilde veriyi almak için**
+
+- `/api/users?limit=unlimited`
 ---
 
 #### order_by
