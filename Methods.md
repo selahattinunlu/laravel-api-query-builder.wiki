@@ -31,6 +31,7 @@ $queryBuilder->build()->get();
 $queryBuilder = new QueryBuilder(new User, $request);
 
 $queryBuilder->build()->lists('name', 'id');
+```
 
 ---
 
