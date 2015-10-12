@@ -2,11 +2,11 @@
 
 Sıralama için kullanılır, iki parametre alır. 
 
-**Parametreler** (String column, String direction)
+**Parametreler** (String column, String direction) ya da (String "random")
 
 **Default** id,desc
 
-**Örnek** `?order_by=id,desc`
+**Örnek** `?order_by=id,desc`, `?order_by=random`
 
 ### group_by
 
