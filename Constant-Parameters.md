@@ -1,10 +1,10 @@
 ### order_by
 
-**Parameters** (String column, String direction)
+**Parameters** (String column, String direction) or (String "random")
 
 **Default** id,desc
 
-**Example:** `?order_by=id,desc`
+**Example:** `?order_by=id,desc`, `?order_by=random`
 
 ### group_by
 
