@@ -41,6 +41,13 @@ User::with(['city' => function($q) {
 - `/api/users?order_by=name,asc`
 - **Oluşacak sorgu =** `Users::orderBy('name', 'asc')`
 
+Random olarak sıralayabilirsiniz:
+
+- `/api/users?order_by=random`
+- **Oluşacak sorgu =** `Users::orderBy(DB::raw('RAND()'))`
+
+
+
 Birden fazla order_by parametresi de ekleyebilirsiniz
 
 - `/api/users?order_by=name,asc|age,desc|...`
