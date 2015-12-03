@@ -8,6 +8,10 @@ $queryBuilder = new QueryBuilder(new User, $request);
 $queryBuilder->build();
 ```
 
+---
+
+### To access the query results:
+
 ### ->paginate()
 
 ``` php
@@ -22,27 +26,12 @@ $queryBuilder->build()->paginate();
 $queryBuilder = new QueryBuilder(new User, $request);
 
 $queryBuilder->build()->get();
-
----
+```
 
 ### ->lists(String $value, String $key)
 
 ``` php
 $queryBuilder = new QueryBuilder(new User, $request);
 
-$queryBuilder->build()->lists('name', 'id');
-```
-
----
-
-### To access the query results:
-
-``` php
-$queryBuilder = new QueryBuilder(new User, $request);
-
-$queryBuilder->build()->paginate();
-// or
-$queryBuilder->build()->get();
-// or
 $queryBuilder->build()->lists('name', 'id');
 ```
