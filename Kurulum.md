@@ -20,6 +20,6 @@ config/app.php içerisinde yer alan providers dizisine şu satırı ekleyin
 
 ### Konfigürasyon Dosyası
 
-Ön tanımlı limit ve orderBy parametrelerini değiştirmek isterseniz komut satırında şu satırı çalıştırın:
+Ön tanımlı limit, orderBy ve exludedParameters parametrelerini değiştirmek isterseniz komut satırında şu satırı çalıştırın:
 
 `php artisan vendor:publish --provider="Unlu\Laravel\Api\ApiQueryBuilderServiceProvider"`
