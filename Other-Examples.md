@@ -41,6 +41,10 @@ User::with(['city' => function($q) {
 - `/api/users?order_by=name,asc`
 - **The resulting query =** `Users::orderBy('name', 'asc')`
 
+You can sort by random:
+- `/api/users?order_by=random`,
+- **The resulting query=** `Users::orderBy(DB::raw('RAND()'))`
+
 You can sort by multiple columns:
 
 - `/api/users?order_by=name,asc|age,desc|...`
