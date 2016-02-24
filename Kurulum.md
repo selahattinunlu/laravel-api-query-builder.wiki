@@ -14,11 +14,25 @@ composer update
 
 ### Service Provider
 
+#### Laravel İçin:
+
 config/app.php içerisinde yer alan providers dizisine şu satırı ekleyin
 
 `'Unlu\Laravel\Api\ApiQueryBuilderServiceProvider',`
 
+#### Lumen İçin:
+
+bootstrap/app.php dosyasına aşağıdaki satırları ekleyin:
+
+```
+$app->withFacades();
+$app->withEloquent();
+$app->register(Unlu\Laravel\Api\LumenServiceProvider::class);
+```
+
 ### Konfigürasyon Dosyası
+
+**Lumen kullanıyorsanız bu adımı atlayabilirsiniz**
 
 Ön tanımlı limit, orderBy ve exludedParameters parametrelerini değiştirmek isterseniz komut satırında şu satırı çalıştırın:
 
