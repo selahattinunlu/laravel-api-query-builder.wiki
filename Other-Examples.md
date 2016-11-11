@@ -106,6 +106,16 @@ You can sort by multiple columns:
 
 ---
 
+- `/api/users?age[]=18&age[]=23`
+- **The resulting query =** `Users::whereIn('age', [18, 23])`
+
+---
+
+- `/api/users?age[]!=18&age[]!=23`
+- **The resulting query =** `Users::whereNotIn('age', [18, 23])`
+
+---
+
 **For whereBetween:**
 
 - `/api/users?age>10&age<20`
