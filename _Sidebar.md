@@ -14,9 +14,7 @@
 
 [7. Creating Custom Filter](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Creating-Custom-Filter)
 
-[8. Access Operator (=, !=, <, <=, >, >=)](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Access-Operator)
-
-[9. How do exclude parameters from queries?](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/9.-How-do-exclude-parameters-from-queries%3F)
+[8. How do exclude parameters from queries?](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/9.-How-do-exclude-parameters-from-queries%3F)
 
 ### Türkçe
 
