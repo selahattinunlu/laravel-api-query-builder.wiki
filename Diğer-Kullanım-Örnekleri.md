@@ -110,6 +110,16 @@ Birden fazla order_by parametresi de ekleyebilirsiniz
 
 ---
 
+- `/api/users?age[]=18&age[]=23`
+- **Oluşacak sorgu =** `Users::whereIn('age', [18,23])`
+
+---
+
+- `/api/users?age[]!=18&age[]!=23`
+- **Oluşacak sorgu =** `Users::whereNotIn('age', [18,23])`
+
+---
+
 **whereBetween tipinde sorgular için** bir parametreyi birden fazla filtreleyebilirsiniz
 
 - `/api/users?age>10&age<20`
