@@ -79,3 +79,47 @@ class UserQueryBuilder extends QueryBuilder
 ``` 
 
 ---
+
+## Access Operator
+
+If you want to access operator you must edit your method:
+
+``` php
+<?php 
+  use Unlu\Laravel\Api\QueryBuilder;
+
+  class UserQueryBuilder extends QueryBuilder
+  {
+    public function filterByCityId($query, $id, $operator)
+    {
+      return $query->whereHas('city', function($q) use ($id, $operator) {
+        return $q->where('id', $operator, $id);
+      });
+    }
+  }
+?>
+```
+
+---
+
+## All Parameters For Custom Method
+
+``` php
+<?php 
+  use Unlu\Laravel\Api\QueryBuilder;
+
+  class UserQueryBuilder extends QueryBuilder
+  {
+    public function filterByCityId($query, $value, $operator, $type)
+    {
+      return $query->whereHas('city', function($q) use ($id, $operator) {
+        return $q->where('id', $operator, $id);
+      });
+    }
+  }
+?>
+```
+
+- $type parameter's value is "Basic" as default.
+- $type parameter's value will be "In" for whereIn query
+- $type parameter's value will be "NotIn" for whereNotIn query
