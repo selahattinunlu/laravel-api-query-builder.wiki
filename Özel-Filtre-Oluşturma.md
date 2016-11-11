@@ -87,7 +87,7 @@ class UserQueryBuilder extends QueryBuilder
 
 ---
 
-## Özel Filtrelerden Operatöre (<, > <=, !=, = vs) Erişmek
+## Özel Filtrelerden Operatöre (=, !=, <, <=, >, >=) Erişmek
 
 Eğer özel filtreniz içerisinde sadece "=" operatorunu kullanmayacaksanız ve url parametresinde hangi operatorun
 kullandığına erişmek isterseniz methodunuza bir parametre daha eklemeniz yeterli.
