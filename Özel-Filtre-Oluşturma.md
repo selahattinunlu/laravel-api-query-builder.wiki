@@ -87,7 +87,32 @@ class UserQueryBuilder extends QueryBuilder
 
 ---
 
-## All Parameters For Custom Method
+## Özel Filtrelerden Operatöre (<, > <=, !=, = vs) Erişmek
+
+Eğer özel filtreniz içerisinde sadece "=" operatorunu kullanmayacaksanız ve url parametresinde hangi operatorun
+kullandığına erişmek isterseniz methodunuza bir parametre daha eklemeniz yeterli.
+
+Yani methodunuzu şu şekilde güncellemelisiniz:
+
+``` php
+<?php 
+	use Unlu\Laravel\Api\QueryBuilder;
+
+	class UserQueryBuilder extends QueryBuilder
+	{
+		public function filterByCityId($query, $id, $operator)
+		{
+			return $query->whereHas('city', function($q) use ($id, $operator) {
+	            return $q->where('id', $operator, $id);
+	        });
+		}
+	}
+?>
+```
+
+---
+
+## Özel Filtrelerin tüm parametreleri
 
 ``` php
 <?php 
@@ -105,6 +130,6 @@ class UserQueryBuilder extends QueryBuilder
 ?>
 ```
 
-- $type parameter's value is "Basic" as default.
-- $type parameter's value will be "In" for whereIn query
-- $type parameter's value will be "NotIn" for whereNotIn query
+- $type parametresinin ön tanımlı değeri "Basic"tir. 
+- whereIn tarzındaki sorgular için $type parametresinin değeri "In" olur.
+- whereNotIn tarzındaki sorgular için $type parametresinin değeri "NotIn" olur.
