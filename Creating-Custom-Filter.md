@@ -80,7 +80,7 @@ class UserQueryBuilder extends QueryBuilder
 
 ---
 
-## Access Operator
+## Access Operator (=, !=, <, <=, >, >=)
 
 If you want to access operator you must edit your method:
 
