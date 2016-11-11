@@ -32,6 +32,4 @@
 
 [7. Özel Filtre Oluşturma](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/%C3%96zel-Filtre-Olu%C5%9Fturma)
 
-[8. Özel Filtreden Operatöre (=, !=, <, <=, >, >=) Erişme](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/%C3%96zel-Filtrede-Operat%C3%B6re-Eri%C5%9Fme)
-
-[9. Sorgularda bazı parametreleri hariç tutmak](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/9.-Sorgularda-baz%C4%B1-parametreleri-hari%C3%A7-tutmak)
+[8. Sorgularda bazı parametreleri hariç tutmak](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/9.-Sorgularda-baz%C4%B1-parametreleri-hari%C3%A7-tutmak)
