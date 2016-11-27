@@ -66,7 +66,8 @@ Eager Loading.
 
 ### appends
 
-This will add values to Model's appends property as dynamically
+This will add the given values to Model's appends property as dynamically
+https://laravel.com/docs/5.3/eloquent-serialization#appending-values-to-json
 
 **Parameters** (String appends)
 
