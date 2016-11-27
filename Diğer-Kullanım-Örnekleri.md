@@ -62,6 +62,18 @@ Birden fazla order_by parametresi de ekleyebilirsiniz
 
 ---
 
+#### appends
+
+- `/api/users?appends=is_admin,balance`
+- Model'in $appends dizisine "is_admin" ve "balance"ı dahil eder.
+
+Dolayısıyla dönen response'da "is_admin" ve "balance"a erişebilirsiniz.
+
+Eğer bu konuyu bilmiyorsanız şuradan inceleyebilirsiniz:
+https://laravel.com/docs/5.3/eloquent-serialization#appending-values-to-json
+
+---
+
 ## Tablo Sütunları (Where Sorguları)
 
 - `/api/users?name=Selahattin`
