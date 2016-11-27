@@ -59,6 +59,17 @@ You can sort by multiple columns:
 
 ---
 
+#### appends
+
+- `/api/users?appends=is_admin,balance`
+- This will add "is_admin and balance" to Model's $appends property.
+
+Then you can access "is_admin" and "balance" in the response.
+
+https://laravel.com/docs/5.3/eloquent-serialization#appending-values-to-json
+
+---
+
 ## Where queries
 
 - `/api/users?name=Selahattin`
