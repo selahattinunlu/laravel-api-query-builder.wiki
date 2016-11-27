@@ -66,7 +66,7 @@ Eager Loading.
 
 ### appends
 
-This will add dynamic appends to Model
+This will add values to Model's appends property as dynamically
 
 **Parameters** (String appends)
 
