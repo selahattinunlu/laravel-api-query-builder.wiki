@@ -6,6 +6,8 @@
 
 **Example:** `?order_by=id,desc`, `?order_by=random`
 
+---
+
 ### group_by
 
 **Parameters** (String groups)
@@ -13,6 +15,8 @@
 **Default** -
 
 **Example:** `?group_by=id,name,....`
+
+---
 
 ### limit
 
@@ -22,6 +26,8 @@
 
 **Example** ?limit=5, ?limit=unlimited
 
+---
+
 ### page
 
 **Parameters** (Integer page)
@@ -29,6 +35,8 @@
 **Default** 1
 
 **Example** ?page=3
+
+---
 
 ### columns
 
@@ -42,6 +50,8 @@ select columns
 - ?columns=name,age,id
 - ?columns=*,city.id,city.name,country.name
 
+---
+
 ### includes
 
 Eager Loading. 
@@ -51,3 +61,16 @@ Eager Loading.
 **Default** []
 
 **Example** ?includes=city,country,town
+
+---
+
+### appends
+
+This will add dynamic appends to Model
+
+**Parameters** (String appends)
+
+**Default** []
+
+**Examples** 
+- ?appends=is_admin,balance
