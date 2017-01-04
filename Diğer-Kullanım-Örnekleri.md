@@ -132,6 +132,16 @@ https://laravel.com/docs/5.3/eloquent-serialization#appending-values-to-json
 
 ---
 
+- `/api/users?updated_at=[null]`
+- **Oluşacak sorgu =** `Users::whereNull('updated_at')`
+
+---
+
+- `/api/users?updated_at!=[null]`
+- **Oluşacak sorgu =** `Users::whereNotNull('updated_at')`
+
+---
+
 **whereBetween tipinde sorgular için** bir parametreyi birden fazla filtreleyebilirsiniz
 
 - `/api/users?age>10&age<20`
