@@ -127,6 +127,16 @@ https://laravel.com/docs/5.3/eloquent-serialization#appending-values-to-json
 
 ---
 
+- `/api/users?updated_at=[null]`
+- **The resulting query =** `Users::whereNull('updated_at')`
+
+---
+
+- `/api/users?updated_at!=[null]`
+- **The resulting query =** `Users::whereNotNull('updated_at')`
+
+---
+
 **For whereBetween:**
 
 - `/api/users?age>10&age<20`
