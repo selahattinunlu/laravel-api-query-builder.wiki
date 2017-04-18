@@ -2,7 +2,7 @@
 
 **Parameters** (String column, String direction) or (String "random")
 
-**Default** id,desc
+**Default** id,asc
 
 **Example:** `?order_by=id,desc`, `?order_by=random`
 
