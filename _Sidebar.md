@@ -8,13 +8,15 @@
 
 [4. Other Examples](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Other-Examples)
 
-[5. Constant Parameters](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Constant-Parameters)
+[5. Using Custom Request](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Using-Custom-Request)
 
-[6. Methods](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Methods)
+[6. Constant Parameters](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Constant-Parameters)
 
-[7. Creating Custom Filter](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Creating-Custom-Filter)
+[7. Methods](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Methods)
 
-[8. How do exclude parameters from queries?](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/9.-How-do-exclude-parameters-from-queries%3F)
+[8. Creating Custom Filter](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/Creating-Custom-Filter)
+
+[9. How do exclude parameters from queries?](https://github.com/selahattinunlu/laravel-api-query-builder/wiki/9.-How-do-exclude-parameters-from-queries%3F)
 
 ### Türkçe
 
