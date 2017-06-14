@@ -5,7 +5,7 @@ Where did the idea come from?:
 
 Sometimes you want to use custom parameters instead of directly give Request object to query builder.
 
-You need to create a custom request to make this. "RequestCreator" makes easier it.
+You need to create a custom request to make this. "RequestCreator" makes easier it and covers package's all features. (using !=, <, >= etc.)
 
 So, let's create a custom request object like the request object that will be created when call this uri: `/api/users?name=selahattin&age!=23&created_at!=[null]`
 
